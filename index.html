@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>山田 太郎 | 自己紹介</title>
+  <meta name="description" content="山田太郎の自己紹介ページです。">
+  <style>
+    :root {
+      --bg: #faf9f6;
+      --card: #ffffff;
+      --text: #2b2b2b;
+      --sub: #6b6b6b;
+      --accent: #3b6ea5;
+      --line: #e6e3dc;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #17181a;
+        --card: #202225;
+        --text: #ececec;
+        --sub: #a0a0a0;
+        --accent: #7fb0e6;
+        --line: #33363a;
+      }
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: "Hiragino Sans", "Noto Sans JP", "Yu Gothic", sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.8;
+      padding: 48px 20px;
+    }
+    main { max-width: 640px; margin: 0 auto; }
+
+    /* プロフィール */
+    .profile { text-align: center; margin-bottom: 40px; }
+    .avatar {
+      width: 120px; height: 120px;
+      border-radius: 50%;
+      background: var(--accent);
+      color: #fff;
+      font-size: 48px;
+      display: flex; align-items: center; justify-content: center;
+      margin: 0 auto 16px;
+      object-fit: cover;
+    }
+    h1 { font-size: 28px; letter-spacing: 0.05em; }
+    .tagline { color: var(--sub); margin-top: 4px; }
+
+    /* セクション */
+    section {
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: 12px;
+      padding: 24px 28px;
+      margin-bottom: 20px;
+    }
+    h2 {
+      font-size: 16px;
+      color: var(--accent);
+      letter-spacing: 0.1em;
+      margin-bottom: 12px;
+    }
+    ul { list-style: none; }
+    li { padding: 4px 0; }
+    li::before { content: "・"; color: var(--accent); }
+
+    .tags { display: flex; flex-wrap: wrap; gap: 8px; }
+    .tag {
+      border: 1px solid var(--line);
+      border-radius: 999px;
+      padding: 2px 14px;
+      font-size: 14px;
+    }
+
+    .links { display: flex; flex-wrap: wrap; gap: 12px; }
+    .links a {
+      color: var(--accent);
+      text-decoration: none;
+      border-bottom: 1px solid transparent;
+    }
+    .links a:hover { border-bottom-color: var(--accent); }
+
+    footer {
+      text-align: center;
+      color: var(--sub);
+      font-size: 13px;
+      margin-top: 32px;
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <!-- ① プロフィール：名前とひとことを書き換えてください -->
+    <div class="profile">
+      <!-- 写真を使うときは下の行を <img class="avatar" src="me.jpg" alt="山田太郎"> に置き換え -->
+      <div class="avatar">山</div>
+      <h1>山田 太郎</h1>
+      <p class="tagline">Web制作が好きな会社員です</p>
+    </div>
+
+    <!-- ② 自己紹介 -->
+    <section>
+      <h2>ABOUT</h2>
+      <p>
+        はじめまして。東京在住の山田です。<br>
+        普段は〇〇の仕事をしていて、休日はプログラミングの勉強をしています。
+        このページはGitHub Pagesで作りました。
+      </p>
+    </section>
+
+    <!-- ③ 経歴・やってきたこと（行を増やしたり減らしたりしてOK） -->
+    <section>
+      <h2>HISTORY</h2>
+      <ul>
+        <li>20XX年 〇〇大学 卒業</li>
+        <li>20XX年 株式会社〇〇 入社</li>
+        <li>2026年 プログラミングの勉強を開始</li>
+      </ul>
+    </section>
+
+    <!-- ④ 好きなこと・スキル -->
+    <section>
+      <h2>LIKES</h2>
+      <div class="tags">
+        <span class="tag">HTML / CSS</span>
+        <span class="tag">カメラ</span>
+        <span class="tag">コーヒー</span>
+        <span class="tag">旅行</span>
+      </div>
+    </section>
+
+    <!-- ⑤ リンク：URLを自分のものに -->
+    <section>
+      <h2>LINKS</h2>
+      <div class="links">
+        <a href="https://github.com/your-username" target="_blank" rel="noopener">GitHub</a>
+        <a href="https://x.com/your-username" target="_blank" rel="noopener">X</a>
+        <a href="mailto:you@example.com">メール</a>
+      </div>
+    </section>
+
+    <footer>© 2026 山田 太郎</footer>
+  </main>
+</body>
+</html>
