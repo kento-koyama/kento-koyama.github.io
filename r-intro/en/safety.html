@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Food safety through probability | Kento Koyama</title>
+<meta name="description" content="Research of Kento Koyama (Associate Professor　Laboratory of Agricultural &amp; Food Process Engineering　Graduate School of Agricultural Science, Hokkaido University)">
+<link rel="alternate" hreflang="ja" href="../safety.html">
+<link rel="alternate" hreflang="en" href="safety.html">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=M+PLUS+Rounded+1c:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../style.css">
+<link rel="icon" href="../logo.svg" type="image/svg+xml">
+</head>
+<body>
+<nav class="navbar"><div class="nav-in">
+<a class="brand" href="index.html" aria-label="Kento Koyama (home)" title="Kento Koyama"><svg viewBox="0 0 64 64" width="34" height="34" aria-hidden="true"><rect x="2" y="2" width="60" height="60" rx="16" fill="#45081d"/><g stroke-width="5" stroke-linecap="round" stroke-linejoin="round" fill="none"><path d="M14 18 L14 46 M30 18 L15 32 L30 46" stroke="#f3e6d3"/><path d="M34 18 L34 46 M50 18 L35 32 L50 46" stroke="#c9b48f"/></g></svg></a>
+<div class="links"><a href="index.html">Home</a><a href="research.html" class="active">Research</a><a href="apps.html">Web apps</a><a href="contact.html">Contact</a><a class="lang" href="../safety.html" hreflang="ja" title="日本語">日本語</a></div>
+</div></nav>
+<main>
+<div class="crumb"><a href="index.html">Home</a> › <a href="research.html">Research</a></div>
+<div class="prose"><h1>Food safety through probability</h1>
+<p class="lead">Reproducing the behavior of each bacterial cell stochastically to assess food safety, including sterilization conditions and shelf life</p>
+<div class="gallery"><a class="fig" href="../images/en_safety_kinetic_vs_stochastic.jpg" target="_blank" rel="noopener"><img src="../images/en_safety_kinetic_vs_stochastic.jpg" alt="" loading="lazy"></a></div>
+<hr>
+<h2>10,000 meals a day: can you guarantee that every single one is safe?</h2>
+<ul><li>Manufactured food reaches homes in small portions and in very large numbers.<ul><li>Inspecting many small lots is difficult, so an evaluation based on probability is useful.</li><li>A reliable computational technique that can state “spoilage will not occur before the best-before date with a probability of 99.99…%”.</li></ul></li><li>This becomes possible by reproducing the behavior of each bacterial cell with probabilities.<ul><li>Verified by repeated experiments with bacteria.</li></ul></li><li>The basis for spoilage and safety, which has long been vague, can be quantified.<ul><li>A new evaluation technique that also takes the variability in bacterial vitality into account.</li></ul></li></ul>
+<hr>
+<h2>Research</h2>
+<ul><li>Patterns in the growth and death of a single-strain bacterial population are expressed with probability distributions:<ul><li>① variability in the initial cell number</li><li>② variability in the number of surviving cells during inactivation</li><li>③ variability in the number of cells during growth</li><li>These three are variability and can be defined. <a href="variability.html">Column: experimental error and variability</a></li></ul></li><li>If ①–③ can be evaluated, the green range in the figure below can be described.<ul><li>Even over 1,000 repetitions, the death patterns of the bacterial population can be described.</li><li>CFU: colony forming unit</li></ul></li></ul>
+<div class="gallery"><a class="fig" href="../images/en_safety_simulation.jpg" target="_blank" rel="noopener"><img src="../images/en_safety_simulation.jpg" alt="" loading="lazy"></a></div>
+<h2>Answer to the question</h2>
+<ul><li>Variability seen in the behavior of a single-strain bacterial population:<ul><li>① variability in the initial cell number: <strong>described by the Poisson distribution</strong></li><li>② variability in surviving cells during inactivation: <strong>described by the binomial distribution</strong></li><li>③ variability in cell numbers during growth: <strong>described by the negative binomial distribution</strong></li></ul></li></ul>
+<h2>Why probability distributions?</h2>
+<ul><li>Poisson distribution: countable objects divided by splitting space<ul><li>e.g. taking microorganisms out with a pipette</li></ul></li><li>Binomial distribution: either/or events, like the two sides of a coin<ul><li>e.g. the number of surviving cells at a given time</li></ul></li><li>Negative binomial distribution: how many successes before a failure?<ul><li>Describes how many growth events occur before a cell hits a non-growth event</li></ul></li></ul>
+<h2>Key points</h2>
+<ul><li>We know the range of growth and death behavior of a single-strain population.<ul><li>You can see at a glance what range bacterial behavior would fall in if the experiment were repeated a million times.</li><li>Experiments are finite; the range of calculation is almost infinite.</li></ul></li><li>Cell numbers of a single strain can be expressed with discrete distributions.<ul><li>Cell numbers are expressed as 1, 2, 3, …</li><li>Conventional methods give values such as 0.111 cells/ml, which cannot be counted.<ul><li>In the end, how many cells actually survive remains unknown.</li></ul></li></ul></li></ul>
+<h2>Future challenges</h2>
+<ul><li>When the microbiota is complex and bacteria compete with each other</li><li>When bacteria are densely packed, as in biofilms</li><li>When quorum sensing makes bacteria sense the density of their own species and control the production of substances</li><li>This study assumes that individual cells behave independently of each other.<ul><li>Additional calculations are therefore needed when cells interact.</li></ul></li></ul>
+<h2>Basis: describing small cell numbers with the Poisson distribution (initial cell number)</h2>
+<p>When a small number of bacteria contaminate food, are they also present in other lots? We evaluate this mathematically.</p>
+<h3>Background</h3>
+<ul><li>Fewer than 100 surviving bacterial cells can cause food poisoning.</li><li>The behavior of populations that include small numbers of cells needs to be evaluated.</li><li>Continuous distributions such as the normal distribution, which can take negative values, cannot handle small cell numbers.</li><li>Cell numbers are countable, discrete values such as 0, 1, 2.</li><li>A way to evaluate cell numbers with discrete distributions is needed.</li></ul>
+<h3>Experiment</h3>
+<ul><li>Bacteria were taken from a suspension, aiming at a few cells.</li><li>Cell numbers were measured by the spread plate method.</li><li>Counts were repeated 96 times.</li></ul>
+<h3>Results</h3>
+<ul><li>Cell numbers follow the Poisson distribution.</li><li>Poisson distribution: the number of counts occurring randomly in a given time or space<ul><li>Examples<ul><li>airborne microorganisms per m²</li><li>emails per day</li></ul></li></ul></li></ul>
+<h2>Application 1: evaluating sterilization conditions (inactivation)</h2>
+<h3>Background</h3>
+<ul><li>The inactivation of bacterial populations has been described with average values.</li><li>However, small numbers of cells can behave very differently from the average.</li><li>Even a few surviving cells carry a risk of food poisoning.</li><li>We want to predict the behavior of populations that include small numbers of cells.</li><li>We built a model of bacterial behavior based on probability theory.</li></ul>
+<h3>Theory</h3>
+<ul><li>Inactivation of a bacterial population is log-linear.</li><li>The fraction of cells dying per unit time is constant regardless of the initial cell number.<ul><li>The death of each cell can be defined as independent.</li><li>The number of surviving cells at a given time is described with the binomial distribution.</li></ul></li></ul>
+<h2>Application 2: evaluating shelf life (growth)</h2>
+<h3>Background</h3>
+<ul><li>The growth of bacterial populations has been described with average values.</li><li>However, small numbers of cells can behave very differently from the average.</li><li>Even a few surviving cells carry a risk of food poisoning.</li><li>We want to predict the behavior of populations that include small numbers of cells.</li><li>We built a model of bacterial behavior based on probability theory.</li></ul>
+<h3>Theory</h3>
+<ul><li>Growth of a bacterial population is log-linear.</li><li>The fraction of cells growing per unit time is constant regardless of the initial cell number.<ul><li>The growth of each cell is defined as independent.</li><li>The number of cells at a given time is described with the negative binomial distribution.</li></ul></li></ul>
+<h2>Web app</h2>
+<p>Try both inactivation and growth in your browser.<br><a href="https://stochastic-growth-inactivation-488791818961.asia-northeast1.run.app" target="_blank" rel="noopener">Open app ↗</a></p>
+<details class="fold"><summary>Papers<span class="n">8</span></summary><div class="fold-body">
+<h3>Poisson distribution</h3>
+<ul class="pubs"><li><b>Koyama, K.</b>, Hokunan, H., Hasegawa, M., Kawamura, S., Koseki, S., Do bacterial cell numbers follow a theoretical Poisson distribution? Comparison of experimentally obtained numbers of single cells with random number generation via computer simulation, 2016, Food microbiology 60, 49–53.  <a href="https://doi.org/10.1016/j.fm.2016.05.019" target="_blank" rel="noopener">DOI: 10.1016/j.fm.2016.05.019</a></li></ul>
+<h3>Stochastic inactivation and growth of bacterial populations</h3>
+<ul class="pubs"><li><b>Koyama, K.</b>, Abe, H., Kawamura, S., Koseki, S. Stochastic simulation for death probability of bacterial population considering variability in individual cell inactivation time and initial number of cells, 2019, International Journal of Food Microbiology, 290, 125-131. <a href="https://doi.org/10.1016/j.ijfoodmicro.2018.10.009" target="_blank" rel="noopener">DOI: 10.1016/j.ijfoodmicro.2018.10.009</a></li><li><b>Koyama, K.</b>, Abe, H., Kawamura, S., Koseki, S. Calculating stochastic inactivation of individual cells in a bacterial population using variability in individual cell inactivation time and initial cell number, 2019, Journal of Theoretical Biology, 469, 172–179. <a href="https://doi.org/10.1016/j.jtbi.2019.01.042" target="_blank" rel="noopener">DOI: 10.1016/j.jtbi.2019.01.042</a></li><li><b>Koyama, K.</b>,  Hiura, S., Abe, H.,  Koseki, S. Application of growth rate from kinetic model to calculate stochastic growth of a bacteria population at low contamination level, 2021, Journal of Theoretical Biology, 525, 21, 110758 <a href="https://doi.org/10.1016/j.jtbi.2021.110758" target="_blank" rel="noopener">DOI: 10.1016/j.jtbi.2021.110758</a></li><li>Abe, H., <b>Koyama, K.</b>, Kawamura, S., Koseki, S. Stochastic modeling of variability in survival behavior of Bacillus simplex spore population during isothermal inactivation at the single cell level using a Monte Carlo simulation, 2019, Food Microbiology, 82, 436-444. <a href="https://doi.org/10.1016/j.fm.2019.03.005" target="_blank" rel="noopener">DOI: 10.1016/j.fm.2019.03.005</a></li><li>Abe, H., <b>Koyama, K.</b>, Takeoka, K., Doto, S., Koseki, S. Describing the Individual Spore Variability and the Parameter Uncertainty in Bacterial Survival Kinetics Model by Using Second-Order Monte Carlo Simulation, 2020,  Frontier in Microbiology. 11:985. <a href="https://doi.org/10.3389/fmicb.2020.00985" target="_blank" rel="noopener">DOI: 10.3389/fmicb.2020.00985</a></li><li>Hiura, S., Abe, H., <b>Koyama, K.</b>, Koseki, S. Transforming kinetic model into a stochastic inactivation model: Statistical evaluation of stochastic inactivation of individual cells in a bacterial population,  2020, Food Microbiology, 91, 103508. <a href="https://doi.org/10.1016/j.fm.2020.103508" target="_blank" rel="noopener">DOI: 10.1016/j.fm.2020.103508</a></li><li>Hiura, S., Abe, H., <b>Koyama, K.</b>, Koseki, S. Bayesian generalized linear model for simulating bacterial inactivation/growth considering variability and uncertainty, 2021, Frontiers in Microbiology. 12:674364. <a href="https://doi.org/10.3389/fmicb.2021.674364" target="_blank" rel="noopener">DOI: 10.3389/fmicb.2021.674364</a></li></ul>
+</div></details><details class="fold"><summary>Book<span class="n">1</span></summary><div class="fold-body">
+<p>Predictive Food Microbiology: Theory and Practice (Corona Publishing, in Japanese) <a href="https://www.coronasha.co.jp/np/isbn/9784339067644/" target="_blank" rel="noopener">Publisher&#x27;s page ↗</a></p>
+</div></details><details class="fold"><summary>Funding<span class="n">3</span></summary><div class="fold-body">
+<table class="grants"><tr><td>2019–2021</td><td>JSPS KAKENHI</td><td>Grant-in-Aid for Research Activity Start-up</td></tr><tr><td>2017–2019</td><td>JSPS KAKENHI</td><td>Grant-in-Aid for JSPS Fellows</td></tr><tr><td>2017–2019</td><td>JSPS</td><td>Human resource development program</td></tr></table></div></details>
+<div class="back"><a href="research.html">← Back to research topics</a></div></div>
+</main>
+<footer><div class="foot-in">
+<span>© 2026 Kento Koyama</span>
+<span><a href="contact.html">Contact</a><a href="https://www.afpe-hu.jp/en.html">Lab ↗</a><a href="https://researchmap.jp/koyama_kento" target="_blank" rel="noopener">researchmap ↗</a><a href="https://github.com/kento-koyama" target="_blank" rel="noopener">GitHub ↗</a></span>
+</div></footer>
+<script src="../script.js"></script>
+</body>
+</html>
