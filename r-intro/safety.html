@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>確率で考える食品の安全性 | 小山 健斗</title>
+<meta name="description" content="小山 健斗（北海道大学大学院農学研究院　食品加工工学研究室　准教授）の研究紹介">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=M+PLUS+Rounded+1c:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<link rel="icon" href="logo.svg" type="image/svg+xml">
+</head>
+<body>
+<nav class="navbar"><div class="nav-in">
+<a class="brand" href="index.html" aria-label="小山 健斗（ホーム）" title="小山 健斗"><svg viewBox="0 0 64 64" width="34" height="34" aria-hidden="true"><rect x="2" y="2" width="60" height="60" rx="16" fill="#45081d"/><g stroke-width="5" stroke-linecap="round" stroke-linejoin="round" fill="none"><path d="M14 18 L14 46 M30 18 L15 32 L30 46" stroke="#f3e6d3"/><path d="M34 18 L34 46 M50 18 L35 32 L50 46" stroke="#c9b48f"/></g></svg></a>
+<div class="links"><a href="index.html">ホーム</a><a href="research.html" class="active">研究課題</a><a href="apps.html">Webアプリ</a><a href="contact.html">お問い合わせ</a></div>
+</div></nav>
+<main>
+<div class="crumb"><a href="index.html">ホーム</a> › <a href="research.html">研究課題</a></div>
+<div class="prose"><h1>確率で考える食品の安全性</h1>
+<p class="lead">細菌ひとつひとつのふるまいを確率で再現し、殺菌条件や消費期限まで含めて安全性を評価</p>
+<div class="gallery"><a class="fig" href="images/62257ad9ff6982001d78dfd5.jpg" target="_blank" rel="noopener"><img src="images/62257ad9ff6982001d78dfd5.jpg" alt="" loading="lazy"></a></div>
+<hr>
+<h2>1日に1万食の製造　すべての商品が安全であると保証できますか？</h2>
+<ul><li>製造された食品は各家庭に届くため，少量で多数の数がある。<ul><li>少数で多数のロット検査は困難であるため，確率に基づいた評価があると便利</li><li>99.99...%の確率で，賞味期限内に腐敗が発生しません。を実現する確かな計算技術</li></ul></li><li>細菌のひとつひとつの動きを確率で再現すれば可能。<ul><li>細菌を用いた反復実験でも証明済み</li></ul></li><li>今まで曖昧にされていた腐敗発生および安全性の根拠を数値化できる。<ul><li>細菌の生命力のばらつきも考慮に入れた斬新な評価技術</li></ul></li></ul>
+<hr>
+<h2>研究内容</h2>
+<ul><li>単一菌株の細菌集団の増殖・死滅挙動に見られるパターンを確率分布を用いて表現<ul><li>①初期菌数のばらつき</li><li>②死滅過程における生残細菌数のばらつき</li><li>③増殖過程における増殖した細菌数のばらつき</li><li>上記3つはVariability（変動性）であり定義可能 <a href="variability.html">コラム：実験誤差とばらつき</a></li></ul></li><li>①〜③を評価できれば下図の緑の範囲を表現可能<ul><li>1000反復しても，細菌集団の死滅パターンを記述可能</li><li>CFU: Colony forming unit</li></ul></li></ul>
+<div class="gallery"><a class="fig" href="images/62257ac39697470020cab7f9.jpg" target="_blank" rel="noopener"><img src="images/62257ac39697470020cab7f9.jpg" alt="" loading="lazy"></a></div>
+<h2>課題への回答</h2>
+<ul><li>単一菌株の細菌集団の挙動に見られるばらつき<ul><li>①初期菌数のばらつき　<strong>ポアソン分布で表記</strong></li><li>②死滅過程における生残細菌数のばらつき　<strong>二項分布で表記</strong></li><li>③増殖過程における増殖した細菌数のばらつき　<strong>負の二項分布で表記</strong></li></ul></li></ul>
+<h2>なぜ確率分布</h2>
+<ul><li>ポアソン分布：空間の分割により，数えられるものが分けられる<ul><li>ピペットを用いた微生物の取り出し</li></ul></li><li>二項分布：コインの裏表のような二者択一の事象を扱う。<ul><li>ある時間におけるひとつの微生物の生残数</li></ul></li><li>負の二項分布：失敗するまでに何回成功するのか？<ul><li>細菌が非増殖イベントになるまで，増殖のイベントを引き当てる回数を記述</li></ul></li></ul>
+<h2>ポイント</h2>
+<ul><li>単一菌株の細菌集団の増殖・死滅の挙動の範囲がわかる。<ul><li>100万回実験した際に，細菌挙動はどの範囲になるのか？ひと目でわかる。</li><li>実験回数は有限，計算範囲はほぼ無限</li></ul></li><li>単一菌株の細菌数を離散分布で表せる。<ul><li>細菌数を1, 2, 3, ...で表現される</li><li>既存の評価では細菌数が0.111(cell/ml)など個数として数えられない値をとる。<ul><li>結局、何個が生残しているか？不明</li></ul></li></ul></li></ul>
+<h2>今後の課題</h2>
+<ul><li>細菌叢が複雑で細菌間での競合関係がある場合</li><li>バイオフィルムなど細菌集団が密集している場合</li><li>クオラムセンシングにより，同種の菌の生息密度を感知して，それに応じて物質の産生をコントロールする場合</li><li>本研究では，「個々の細菌が互いに独立である」という仮説のもと計算している。<ul><li>そのため，細菌同士が干渉し合う，条件では追加の計算が追加で必要となる。</li></ul></li></ul>
+<h2>基礎：少数の細菌数をポアソン分布で表す（初期菌数）</h2>
+<p>少数の細菌の混入時に，他のロットにも存在するか？を数理で評価する。</p>
+<h3>背景</h3>
+<ul><li>100個未満の少ない細菌が残存し，食中毒を引き起こす事例あり</li><li>少数の細菌を含んだ細菌集団挙動の評価が必要</li><li>現状，負の値をとる正規分布のような連続分布では，少数の細菌数の評価ができない。</li><li>細菌数は0,1,2などカウント可能な離散値を取る。</li><li>離散分布を用いた細菌数の評価方法が必要</li></ul>
+<h3>実験</h3>
+<ul><li>数個を狙い，細菌を溶液から取り出す。</li><li>平板塗抹法により細菌数を測定</li><li>96反復の菌数測定</li></ul>
+<h3>結果</h3>
+<ul><li>細菌数はポアソン分布に従う</li><li>ポアソン分布：ある時間or空間にランダムに発生するカウント数<ul><li>例<ul><li>1m2あたりの浮遊微生物数</li><li>1日あたりのメールの数</li></ul></li></ul></li></ul>
+<h3>発表資料</h3>
+<div class="gallery"><a class="fig" href="images/622574f8fb430f001f9f827e.jpg" target="_blank" rel="noopener"><img src="images/622574f8fb430f001f9f827e.jpg" alt="" loading="lazy"></a><a class="fig" href="images/622574f5a96cb7001f0bd7af.jpg" target="_blank" rel="noopener"><img src="images/622574f5a96cb7001f0bd7af.jpg" alt="" loading="lazy"></a></div>
+<h2>応用1：殺菌条件を評価する（死滅）</h2>
+<h3>背景</h3>
+<ul><li>細菌集団の死滅挙動は平均値で表記されてきた。</li><li>一方で，少数の細菌では平均値から離れた挙動をとる。</li><li>食中毒少数の生残でも，食中毒を引き起こすリスクを持つ</li><li>少数の細菌を含んだ細菌集団挙動を予測したい。</li><li>確率論を用いた細菌挙動モデルを作成した</li></ul>
+<h3>理論</h3>
+<ul><li>細菌集団の死滅挙動は片対数</li><li>初期菌数に依らず単位時間あたりの死滅割合は一定<ul><li>ひとつひとつの細菌の死滅は独立であると定義可能</li><li>二項分布を用いて，ある時間の生残細菌数を表記</li></ul></li></ul>
+<h3>発表資料</h3>
+<div class="carousel"><div class="track"><a class="slide" href="images/622574ebebeaa50020fc9097.jpg" target="_blank" rel="noopener"><img src="images/622574ebebeaa50020fc9097.jpg" alt="スライド 1" loading="lazy"></a><a class="slide" href="images/622574e8a6ac61001dd8b15a.jpg" target="_blank" rel="noopener"><img src="images/622574e8a6ac61001dd8b15a.jpg" alt="スライド 2" loading="lazy"></a><a class="slide" href="images/622574e55672ba001d2f5d9d.jpg" target="_blank" rel="noopener"><img src="images/622574e55672ba001d2f5d9d.jpg" alt="スライド 3" loading="lazy"></a></div><div class="bar"><button class="nav prev" aria-label="前のスライド">‹</button><div class="count"><span>1</span> / 3</div><button class="nav next" aria-label="次のスライド">›</button></div></div>
+<h2>応用2：消費期限を評価する（増殖）</h2>
+<h3>背景</h3>
+<ul><li>細菌集団の増殖挙動は平均値で表記されてきた。</li><li>一方で，少数の細菌では平均値から離れた挙動をとる。</li><li>食中毒少数の生残でも，食中毒を引き起こすリスクを持つ</li><li>少数の細菌を含んだ細菌集団挙動を予測したい。</li><li>確率論を用いた細菌挙動モデルを作成した</li></ul>
+<h3>理論</h3>
+<ul><li>細菌集団の増殖挙動は片対数</li><li>初期菌数に依らず単位時間あたりの増殖割合は一定<ul><li>ひとつひとつの細菌の増殖は独立であると定義</li><li>負の二項分布を用いて，ある時間の生残細菌数を表記</li></ul></li></ul>
+<h3>発表資料</h3>
+<div class="gallery"><a class="fig" href="images/622577aec457bd00202fa5b7.jpg" target="_blank" rel="noopener"><img src="images/622577aec457bd00202fa5b7.jpg" alt="" loading="lazy"></a><a class="fig" href="images/622577abaed271001e3f84f4.jpg" target="_blank" rel="noopener"><img src="images/622577abaed271001e3f84f4.jpg" alt="" loading="lazy"></a></div>
+<h2>Webアプリ</h2>
+<p>死滅と増殖の両方を、ブラウザで試せます。<br><a href="https://stochastic-growth-inactivation-488791818961.asia-northeast1.run.app" target="_blank" rel="noopener">アプリを開く ↗</a></p>
+<details class="fold"><summary>英語論文<span class="n">8件</span></summary><div class="fold-body">
+<h3>ポアソン分布</h3>
+<ul class="pubs"><li><b>Koyama, K.</b>, Hokunan, H., Hasegawa, M., Kawamura, S., Koseki, S., Do bacterial cell numbers follow a theoretical Poisson distribution? Comparison of experimentally obtained numbers of single cells with random number generation via computer simulation, 2016, Food microbiology 60, 49–53.  <a href="https://doi.org/10.1016/j.fm.2016.05.019" target="_blank" rel="noopener">DOI: 10.1016/j.fm.2016.05.019</a></li></ul>
+<h3>確率論的な細菌集団の死滅・増殖挙動</h3>
+<ul class="pubs"><li><b>Koyama, K.</b>, Abe, H., Kawamura, S., Koseki, S. Stochastic simulation for death probability of bacterial population considering variability in individual cell inactivation time and initial number of cells, 2019, International Journal of Food Microbiology, 290, 125-131. <a href="https://doi.org/10.1016/j.ijfoodmicro.2018.10.009" target="_blank" rel="noopener">DOI: 10.1016/j.ijfoodmicro.2018.10.009</a></li><li><b>Koyama, K.</b>, Abe, H., Kawamura, S., Koseki, S. Calculating stochastic inactivation of individual cells in a bacterial population using variability in individual cell inactivation time and initial cell number, 2019, Journal of Theoretical Biology, 469, 172–179. <a href="https://doi.org/10.1016/j.jtbi.2019.01.042" target="_blank" rel="noopener">DOI: 10.1016/j.jtbi.2019.01.042</a></li><li><b>Koyama, K.</b>,  Hiura, S., Abe, H.,  Koseki, S. Application of growth rate from kinetic model to calculate stochastic growth of a bacteria population at low contamination level, 2021, Journal of Theoretical Biology, 525, 21, 110758 <a href="https://doi.org/10.1016/j.jtbi.2021.110758" target="_blank" rel="noopener">DOI: 10.1016/j.jtbi.2021.110758</a></li><li>Abe, H., <b>Koyama, K.</b>, Kawamura, S., Koseki, S. Stochastic modeling of variability in survival behavior of Bacillus simplex spore population during isothermal inactivation at the single cell level using a Monte Carlo simulation, 2019, Food Microbiology, 82, 436-444. <a href="https://doi.org/10.1016/j.fm.2019.03.005" target="_blank" rel="noopener">DOI: 10.1016/j.fm.2019.03.005</a></li><li>Abe, H., <b>Koyama, K.</b>, Takeoka, K., Doto, S., Koseki, S. Describing the Individual Spore Variability and the Parameter Uncertainty in Bacterial Survival Kinetics Model by Using Second-Order Monte Carlo Simulation, 2020,  Frontier in Microbiology. 11:985. <a href="https://doi.org/10.3389/fmicb.2020.00985" target="_blank" rel="noopener">DOI: 10.3389/fmicb.2020.00985</a></li><li>Hiura, S., Abe, H., <b>Koyama, K.</b>, Koseki, S. Transforming kinetic model into a stochastic inactivation model: Statistical evaluation of stochastic inactivation of individual cells in a bacterial population,  2020, Food Microbiology, 91, 103508. <a href="https://doi.org/10.1016/j.fm.2020.103508" target="_blank" rel="noopener">DOI: 10.1016/j.fm.2020.103508</a></li><li>Hiura, S., Abe, H., <b>Koyama, K.</b>, Koseki, S. Bayesian generalized linear model for simulating bacterial inactivation/growth considering variability and uncertainty, 2021, Frontiers in Microbiology. 12:674364. <a href="https://doi.org/10.3389/fmicb.2021.674364" target="_blank" rel="noopener">DOI: 10.3389/fmicb.2021.674364</a></li></ul>
+</div></details><details class="fold"><summary>書籍<span class="n">1件</span></summary><div class="fold-body">
+<p>食品予測微生物学 - 理論と実践 -（コロナ社） <a href="https://www.coronasha.co.jp/np/isbn/9784339067644/" target="_blank" rel="noopener">出版社のページ ↗</a></p>
+</div></details><details class="fold"><summary>研究費<span class="n">3件</span></summary><div class="fold-body">
+<table class="grants"><tr><td>2019-2021</td><td>科研費</td><td>研究活動スタート支援</td></tr><tr><td>2017-2019</td><td>科研費</td><td>特別研究員奨励費</td></tr><tr><td>2017-2019</td><td>JSPS</td><td>人材育成事業</td></tr></table></div></details>
+<div class="back"><a href="research.html">← 研究課題一覧へ</a></div></div>
+</main>
+<footer><div class="foot-in">
+<span>© 2026 小山 健斗</span>
+<span><a href="contact.html">お問い合わせ</a><a href="https://www.afpe-hu.jp/">研究室 ↗</a><a href="https://researchmap.jp/koyama_kento" target="_blank" rel="noopener">researchmap ↗</a><a href="https://github.com/kento-koyama" target="_blank" rel="noopener">GitHub ↗</a></span>
+</div></footer>
+<script src="script.js"></script>
+</body>
+</html>
